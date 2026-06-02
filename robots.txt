@@ -1,0 +1,15 @@
+User-agent: *
+
+Allow: /
+Allow: /style/
+Allow: /img/
+
+Disallow: /db.php
+Disallow: /handler.php
+
+Disallow: /login.php
+Disallow: /register.php
+
+Disallow: /profile.php
+Disallow: /admin.php
+Disallow: /admin_panel.php
